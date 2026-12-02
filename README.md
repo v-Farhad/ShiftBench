@@ -9,6 +9,19 @@ image to its source image, category, shift type, severity level and generation p
 
 The dataset is available on Hugging Face: https://huggingface.co/datasets/vFarhad/ShiftBench
 
+## Citation
+
+If you use ShiftBench, please cite:
+
+```bibtex
+@article{nouri2026shiftbench,
+  title   = {ShiftBench: A Robustness Benchmark for Industrial Visual Anomaly Detection under Distribution Shift},
+  author  = {Nouri, Farhad and Alipour Talemi, Niloufar and Afghah, Fatemeh and Camp, Joseph and Kashiani, Hossein},
+  journal = {arXiv preprint arXiv:2612.00491},
+  year    = {2026}
+}
+```
+
 ## Examples
 
 Each plate shows five examples of one shift, drawn from different MVTec AD categories and defect types
@@ -83,19 +96,6 @@ corresponding ShiftBench image; the severity level is printed beneath each colum
 
 ShiftBench is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike
 4.0 International License (CC BY-NC-SA 4.0). See [LICENSE](LICENSE).
-
-## Citation
-
-If you use ShiftBench, please cite:
-
-```bibtex
-@article{nouri2026shiftbench,
-  title   = {ShiftBench: A Robustness Benchmark for Industrial Visual Anomaly Detection under Distribution Shift},
-  author  = {Nouri, Farhad and Alipour Talemi, Niloufar and Afghah, Fatemeh and Camp, Joseph and Kashiani, Hossein},
-  journal = {arXiv preprint arXiv:2612.00491},
-  year    = {2026}
-}
-```
 
 ## Attribution
 
