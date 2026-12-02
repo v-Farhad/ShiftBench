@@ -22,6 +22,26 @@ If you use ShiftBench, please cite:
 }
 ```
 
+## License
+
+ShiftBench is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 International License (CC BY-NC-SA 4.0). See [LICENSE](LICENSE).
+
+## Attribution
+
+ShiftBench images are adapted from the MVTec Anomaly Detection dataset (MVTec AD),
+© MVTec Software GmbH (https://www.mvtec.com/company/research/datasets/mvtec-ad),
+which is licensed under CC BY-NC-SA 4.0. The original images were modified using an
+image-generation model to introduce distribution shifts, such as changes in lighting,
+color, blur, or background. ShiftBench images are distributed under CC BY-NC-SA 4.0;
+see [LICENSE](LICENSE).
+
+If you use ShiftBench, please also cite MVTec AD:
+
+P. Bergmann, M. Fauser, D. Sattlegger, and C. Steger, "MVTec AD: A Comprehensive
+Real-World Dataset for Unsupervised Anomaly Detection," in *Proceedings of the IEEE/CVF
+Conference on Computer Vision and Pattern Recognition (CVPR)*, 2019.
+
 ## Examples
 
 Each plate shows five examples of one shift, drawn from different MVTec AD categories and defect types
@@ -91,23 +111,3 @@ corresponding ShiftBench image; the severity level is printed beneath each colum
 **Vignetting.** Examples shown: screw (subtle), zipper (mild), capsule (intense), grid (intense), cable (intense).
 
 ![Vignetting](samples/plate_vignetting.jpg)
-
-## License
-
-ShiftBench is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike
-4.0 International License (CC BY-NC-SA 4.0). See [LICENSE](LICENSE).
-
-## Attribution
-
-ShiftBench images are adapted from the MVTec Anomaly Detection dataset (MVTec AD),
-© MVTec Software GmbH (https://www.mvtec.com/company/research/datasets/mvtec-ad),
-which is licensed under CC BY-NC-SA 4.0. The original images were modified using an
-image-generation model to introduce distribution shifts, such as changes in lighting,
-color, blur, or background. ShiftBench images are distributed under CC BY-NC-SA 4.0;
-see [LICENSE](LICENSE).
-
-If you use ShiftBench, please also cite MVTec AD:
-
-P. Bergmann, M. Fauser, D. Sattlegger, and C. Steger, "MVTec AD: A Comprehensive
-Real-World Dataset for Unsupervised Anomaly Detection," in *Proceedings of the IEEE/CVF
-Conference on Computer Vision and Pattern Recognition (CVPR)*, 2019.
