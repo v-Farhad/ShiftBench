@@ -4,8 +4,8 @@ ShiftBench is a benchmark for evaluating the robustness of industrial visual ano
 under distribution shift. It contains 25,158 test images generated from the MVTec AD test set,
 covering 16 distribution shifts (changes in illumination, optics, image processing, background
 context and product appearance), five severity levels and 15 industrial categories. Defects are
-left unchanged, so the original MVTec AD ground-truth masks apply; `metadata/` links each image
-to its source image, category, shift type, severity level and generation prompt.
+left unchanged, so the original MVTec AD ground-truth masks apply; the dataset's `metadata/` folder links each
+image to its source image, category, shift type, severity level and generation prompt.
 
 The dataset is available on Hugging Face: https://huggingface.co/datasets/vFarhad/ShiftBench
 
